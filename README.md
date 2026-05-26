@@ -1,11 +1,11 @@
 # Hi there, I'm Anupam! 👋
 
-### 🚀 Computing & AI Student | Technical Problem Solver
+### - Computing & AI Student | Technical Problem Solver
 I am a dedicated Computing and AI undergraduate student focused on building clean, efficient applications, managing data architectures, and optimizing logic. I specialize in backend development, relational databases, and diagnostic code debugging.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### - Tech Stack & Tools
 
 * **Programming Languages:** C, Java, JavaScript, HTML5
 * **Databases & Systems:** Relational Database Management Systems (RDBMS)
@@ -13,15 +13,15 @@ I am a dedicated Computing and AI undergraduate student focused on building clea
 
 ---
 
-### 📈 Current Focus & Projects
-* 💻 Deepening my skills in algorithmic problem solving and AI engineering modules.
-* 🔍 Optimizing codebase architectures and data structures.
-* 🛠️ Open to remote code evaluation, technical writing, and AI training assignments.
+### - Current Focus & Projects
+*  Deepening my skills in algorithmic problem solving and AI engineering modules.
+*  Optimizing codebase architectures and data structures.
+*  Open to remote code evaluation, technical writing, and AI training assignments.
 
 ---
 
-### 📫 Connect with Me
-* **GitHub Portfolio:** You are looking at it! 🚀
+###  Connect with Me
+* **GitHub Portfolio:** You are looking at it! 
 * **Email:** anupamayer48@gmail.com
 
 <!--
